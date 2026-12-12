@@ -1,0 +1,16 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ocs: <https://webizen.au/ontology/ocs#> .
+
+<https://ecopunk.org/entity/cosmos/celestial-mars> a eco:NaturalEmbodiment ;
+    dct:title "Celestial Mars (JPL 499)" ;
+    ocs:epistemicClass "Empirical" ;
+    eco:adultHeightM "1.988"^^xsd:decimal ;
+    eco:canopyWidthM "2.0"^^xsd:decimal ;
+    eco:groundContact "y_0" ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/cosmos/celestial-mars#socket_observe> ;
+    eco:hasSocket <https://ecopunk.org/entity/cosmos/celestial-mars#socket_ecological_couple> .
+@prefix cosmos: <https://ecopunk.org/ontology/cosmos#> .
+<https://ecopunk.org/entity/cosmos/celestial-mars> cosmos:jplNaifId 499 ; cosmos:meanRadiusKm "3389.5"^^xsd:decimal ; cosmos:obliquityDeg "25.19"^^xsd:decimal .
