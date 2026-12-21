@@ -26,3 +26,13 @@ artifacts:
   primary_10d: "dist/celestial-mars-pbr.10d"
   gtop_q42: "dist/celestial-mars-gtop.q42"
   lore_q42: "dist/taxon.q42"
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+maturity_tier: "M0"
+provenance:
+  was_derived_from: "urn:sha256:ba0dc1fd9dda078fa9d7218725d0718d18e5d7129d4549514039413428b8d7bb"
+  pre_upgrade_sha256: "ba0dc1fd9dda078fa9d7218725d0718d18e5d7129d4549514039413428b8d7bb"
